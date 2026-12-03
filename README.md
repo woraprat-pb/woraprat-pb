@@ -39,10 +39,10 @@ Web application for managing bills and splitting expenses among friends, with jo
 
 ### 🏠 Dormitory Management System
 Web system for managing rooms, tenants and leases, with automatic utility billing, payment slip verification and maintenance requests, using separate Admin and Tenant roles.
-- **My role:** Full-Stack Developer / Database Designer
+- **My role:** Full-Stack Developer(support) / Database Designer (Main)
 - Designed a 7-table relational database with ER Diagram and Data Dictionary
 - **Stack:** PHP (Laravel), MySQL, Tailwind CSS, Docker, Figma
-- 🔗 
+- 
 
 ---
 
