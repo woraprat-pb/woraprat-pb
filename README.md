@@ -42,7 +42,7 @@ Web system for managing rooms, tenants and leases, with automatic utility billin
 - **My role:** Full-Stack Developer(support) / Database Designer (Main)
 - Designed a 7-table relational database with ER Diagram and Data Dictionary
 - **Stack:** PHP (Laravel), MySQL, Tailwind CSS, Docker, Figma
-- 
+  
 
 ---
 
