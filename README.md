@@ -35,14 +35,14 @@ Web application for managing bills and splitting expenses among friends, with jo
 - Built Fairness Score, What-if Simulator and Smart Settlement features
 - Wrote Unit and Integration Tests with JUnit 5 and Spring Boot Test
 - **Stack:** Java 17, Spring Boot, Thymeleaf, PostgreSQL, Flyway, Docker
-- 🔗 [Live Demo](https://splitmate-x3db.onrender.com/login) · [Repository](ใส่ลิงก์ repo ที่นี่)
+- 🔗 [Live Demo](https://splitmate-x3db.onrender.com/login) · [Repository](https://github.com/Netiphat13/Project_Principles/tree/woraprat_6733804260_04)
 
 ### 🏠 Dormitory Management System
 Web system for managing rooms, tenants and leases, with automatic utility billing, payment slip verification and maintenance requests, using separate Admin and Tenant roles.
 - **My role:** Full-Stack Developer / Database Designer
 - Designed a 7-table relational database with ER Diagram and Data Dictionary
 - **Stack:** PHP (Laravel), MySQL, Tailwind CSS, Docker, Figma
-- 🔗 [Repository](ใส่ลิงก์ repo ที่นี่)
+- 🔗 
 
 ---
 
